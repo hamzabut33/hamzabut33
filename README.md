@@ -1,6 +1,8 @@
 ## Hi there 👋
 It's Hamza Alzabut. A programmer and researcher. 
+
 I love working on ML4SE, Empirical Software Engineering, and Software Security.
+
 Feel free to reach me at hamzalzabut@gmail.com
 <!--
 **hamzabut33/hamzabut33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
