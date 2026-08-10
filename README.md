@@ -1,7 +1,7 @@
 ## Hi there 👋
 It's Hamza Alzabut. A programmer and researcher. 
 
-I love working on ML4SE, Empirical Software Engineering, and Software Security.
+I love programming and working on ML4SE, Empirical Software Engineering, and Software Security.
 
 Feel free to reach me out at hamzalzabut@gmail.com
 <!--
